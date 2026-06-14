@@ -1,0 +1,24 @@
+node_modules/
+dist/
+build/
+.env
+*.log
+agent/*/bin/
+agent/*/obj/
+.history/
+*.heapsnapshot
+
+# Claude Code
+.claude/
+
+# OpenCode
+.opencode/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Temp
+test.txt
